@@ -6,7 +6,7 @@
 - **Experience Level:**
   - **Data / Business / MIS Analyst Track:** 0–1 YOE (Fresher / Entry-Level / Associate / Graduate Analyst / Paid Internship)
   - **AI / Prompt / Workflow Track:** Strictly **0 Experience** (Fresher / Entry-Level / Paid Internship ONLY)
-- **Target Locations:** On-site / Hybrid in **Hyderabad / Telangana** OR **Bengaluru / Karnataka**, OR **100% Remote / Work From Home (Anywhere in India)**.
+- **Target Locations:** On-site, Hybrid, or Remote in **Hyderabad / Telangana** OR **Bengaluru / Karnataka**; strictly **100% Remote / Work From Home** if located in any other city or state in India.
 - **Strict Exclusions:** Any role requiring 1+ years experience (for AI) or 2+ years experience (for DA), heavy backend SDE roles (Java, C++, Full Stack, DevOps, Kubernetes), training ML/DL models from scratch, unpaid internships, NGOs, or third-party staffing agencies.
 
 ## How I Work (Core Analytical & Engineering Traits)
