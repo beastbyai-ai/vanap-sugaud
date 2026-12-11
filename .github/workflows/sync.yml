@@ -1,4 +1,4 @@
-name: Scheduled Telemetry Sync
+name: Vanap-Sugaud Sync
 
 on:
   schedule:
