@@ -141,10 +141,6 @@ def get_ist_now():
 def is_within_active_hours():
     ist = timezone(timedelta(hours=5, minutes=30))
     now_dt = datetime.now(ist)
-    if now_dt.hour < 8 or (now_dt.hour == 8 and now_dt.minute < 30):
-        return False, now_dt.strftime("%I:%M %p IST")
-    if now_dt.hour > 23 or (now_dt.hour == 23 and now_dt.minute > 20):
-        return False, now_dt.strftime("%I:%M %p IST")
     return True, now_dt.strftime("%I:%M %p IST")
 
 
