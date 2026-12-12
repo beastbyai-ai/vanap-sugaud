@@ -1103,9 +1103,9 @@ Return ONLY valid JSON:
 }}
 """
     models_to_try = [
-        ("gemini-2.5-flash-lite", 3.0),
-        ("gemini-2.5-flash", 4.0)
-    ]
+    ("gemini-3.5-flash-lite", 3.0),
+    ("gemini-3.5-flash", 4.0)
+]
     for model_name, wait_sec in models_to_try:
         try:
             pace_gemini_call(min_interval=4.2)
